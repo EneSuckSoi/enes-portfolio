@@ -15,7 +15,7 @@
   },
   "hero": {
     "name": "Enes Aksoy",
-    "subtitle": "API geliştirme, ölçeklenebilir sistemler ve modern web teknolojileri üzerine çalışan bir backend geliştiricisiyim.",
+    "subtitle": "API geliştirme, ölçeklenebilir sistemler ve modern web teknolojileri üzerine çalışan bir backend geliştiricisiyim. Not: Portremi geçici olarak kedim devraldı; kod incelemesinde kendisi oldukça titizdir. 🐾",
     "viewProjects": "Projeleri gör",
     "contactMe": "İletişime geç"
   },
@@ -120,7 +120,7 @@
     "top": "Başa dön"
   },
   "meta": {
-    "title": "Enes Aksoy | Backend Geliştirici",
+    "title": "Enes Aksoy | Backend Geliştirici (Kedi Onaylı)",
     "description": ".NET, REST API, CRM/BPM süreçleri ve veritabanı tasarımı üzerine çalışan backend geliştirici.",
     "keywords": [
       "Enes Aksoy",
